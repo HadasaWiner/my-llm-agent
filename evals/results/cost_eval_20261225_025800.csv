@@ -1,0 +1,37 @@
+﻿model,tier,task,step,answered_by,calls,tokens_in,tokens_out,seconds,actual_cost_usd,theoretical_cost_usd,priced_by,price_source,status
+openrouter/free,free,single_stock_he,Scope_Gate,nvidia/nemotron-3.5-super-vl:free,1,546,788,13.08,0.00000000,0.00045226,nvidia/nemotron-3.5-super-vl,OpenRouter models API,report
+openrouter/free,free,single_stock_he,Relevance_Router,nvidia/nemotron-3.5-super-vl:free,1,1670,3272,53.43,0.00000000,0.00178834,nvidia/nemotron-3.5-super-vl,OpenRouter models API,report
+openrouter/free,free,single_stock_he,Severity_Worker,liquid/lfm-3-1.7b:free,1,533,2975,13.45,0.00000000,0.00063764,liquid/lfm-3-1.7b,OpenRouter models API,report
+openrouter/free,free,single_stock_he,Report_Writer,"liquid/lfm-3-1.7b:free, nvidia/nemotron-3.5-super-vl:free",2,1729,8513,46.35,0.00000000,0.00240108,"liquid/lfm-3-1.7b, nvidia/nemotron-3.5-super-vl",OpenRouter models API,report
+openrouter/free,free,single_stock_he,Evaluator,nvidia/nemotron-3.5-super-vl:free,2,1573,2352,38.96,0.00000000,0.00134139,nvidia/nemotron-3.5-super-vl,OpenRouter models API,report
+openrouter/free,free,single_stock_he,TOTAL,"liquid/lfm-3-1.7b:free, nvidia/nemotron-3.5-super-vl:free",7,6051,17900,165.27,0.00000000,0.00662071,"liquid/lfm-3-1.7b, nvidia/nemotron-3.5-super-vl",OpenRouter models API,report
+openrouter/free,free,two_stocks_he,Scope_Gate,nvidia/nemotron-3.5-super-vl:free,1,549,681,46.66,0.00000000,0.00040242,nvidia/nemotron-3.5-super-vl,OpenRouter models API,report
+openrouter/free,free,two_stocks_he,Relevance_Router,nvidia/nemotron-3.5-super-vl:free,1,3019,4398,52.34,0.00000000,0.00251991,nvidia/nemotron-3.5-super-vl,OpenRouter models API,report
+openrouter/free,free,two_stocks_he,Severity_Worker,nvidia/nemotron-3.5-super-vl:free,1,688,1536,20.67,0.00000000,0.00082512,nvidia/nemotron-3.5-super-vl,OpenRouter models API,report
+openrouter/free,free,two_stocks_he,Report_Writer,nvidia/nemotron-3.5-super-vl:free,1,777,2355,33.18,0.00000000,0.00122340,nvidia/nemotron-3.5-super-vl,OpenRouter models API,report
+openrouter/free,free,two_stocks_he,Evaluator,particle-ai/particle-1:free,1,1124,292,7.35,0.00000000,0.00022468,particle-ai/particle-1,OpenRouter models API,report
+openrouter/free,free,two_stocks_he,TOTAL,"nvidia/nemotron-3.5-super-vl:free, particle-ai/particle-1:free",5,6157,9262,160.2,0.00000000,0.00519553,"nvidia/nemotron-3.5-super-vl, particle-ai/particle-1",OpenRouter models API,report
+openrouter/free,free,single_stock_en,Scope_Gate,liquid/lfm-3-1.7b:free,1,550,1583,5.33,0.00000000,0.00036060,liquid/lfm-3-1.7b,OpenRouter models API,report
+openrouter/free,free,single_stock_en,Relevance_Router,particle-ai/particle-1:free,1,2490,1030,16.6,0.00000000,0.00068930,particle-ai/particle-1,OpenRouter models API,report
+openrouter/free,free,single_stock_en,Severity_Worker,liquid/lfm-3-1.7b:free,1,795,2270,14.78,0.00000000,0.00051760,liquid/lfm-3-1.7b,OpenRouter models API,report
+openrouter/free,free,single_stock_en,Report_Writer,liquid/lfm-3-1.7b:free,1,875,4802,18.22,0.00000000,0.00103040,liquid/lfm-3-1.7b,OpenRouter models API,report
+openrouter/free,free,single_stock_en,Evaluator,particle-ai/particle-1:free,1,1117,446,9.26,0.00000000,0.00030119,particle-ai/particle-1,OpenRouter models API,report
+openrouter/free,free,single_stock_en,TOTAL,"liquid/lfm-3-1.7b:free, particle-ai/particle-1:free",5,5827,10131,64.19,0.00000000,0.00289909,"liquid/lfm-3-1.7b, particle-ai/particle-1",OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_he,Scope_Gate,deepseek/deepseek-v4.1-flash-1214,1,825,87,1.57,0.00009513,0.00001869,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_he,Relevance_Router,deepseek/deepseek-v4.1-flash-1214,1,1539,1043,8.18,0.00028333,0.00014055,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_he,Severity_Worker,deepseek/deepseek-v4.1-flash-1214,1,813,420,2.65,0.00005826,0.00005853,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_he,Report_Writer,deepseek/deepseek-v4.1-flash-1214,1,615,748,2.6,0.00035915,0.00009591,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_he,Evaluator,deepseek/deepseek-v4.1-flash-1214,1,713,362,1.5,0.00014425,0.00005057,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_he,TOTAL,deepseek/deepseek-v4.1-flash-1214,5,4505,2660,16.5,0.00094011,0.00036425,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,two_stocks_he,Scope_Gate,deepseek/deepseek-v4.1-flash-1214,1,856,84,0.67,0.00002552,0.00001864,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,two_stocks_he,Relevance_Router,deepseek/deepseek-v4.1-flash-1214,1,2974,7725,33.65,0.00177838,0.00095674,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,two_stocks_he,Severity_Worker,deepseek/deepseek-v4.1-flash-1214,1,810,569,6.04,0.00015353,0.00007638,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,two_stocks_he,Report_Writer,deepseek/deepseek-v4.1-flash-1214,1,1204,1568,4.56,0.00078498,0.00020020,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,two_stocks_he,Evaluator,deepseek/deepseek-v4.1-flash-1214,1,1292,228,1.44,0.00017100,0.00004028,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,two_stocks_he,TOTAL,deepseek/deepseek-v4.1-flash-1214,5,7136,10174,46.36,0.00291341,0.00129224,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_en,Scope_Gate,deepseek/deepseek-v4.1-flash-1214,1,850,44,0.37,0.00010480,0.00001378,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_en,Relevance_Router,deepseek/deepseek-v4.1-flash-1214,1,2412,859,4.24,0.00052666,0.00012720,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_en,Severity_Worker,deepseek/deepseek-v4.1-flash-1214,1,799,203,1.15,0.00010819,0.00003235,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_en,Report_Writer,deepseek/deepseek-v4.1-flash-1214,1,880,773,3.17,0.00017410,0.00010156,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_en,Evaluator,deepseek/deepseek-v4.1-flash-1214,1,1273,360,1.69,0.00006146,0.00005593,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report
+deepseek/deepseek-v4.1-flash-1214,paid,single_stock_en,TOTAL,deepseek/deepseek-v4.1-flash-1214,5,6214,2239,10.62,0.00097521,0.00033082,deepseek/deepseek-v4.1-flash-1214,OpenRouter models API,report

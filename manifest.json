@@ -1,0 +1,46 @@
+{
+  "name": "Stock News Monitor Agent",
+  "version": "1.0.0",
+  "description": "Finds recent news for selected stocks, ranks materiality and writes a sourced report. No investment advice.",
+  "creator_name": "Hadasa Winer",
+  "contact_information": "Hw97089@gmail.com",
+  "release_date": "2026-12-25",
+  "repository_url": "https://github.com/HadasaWiner/my-llm-agent",
+  "download_url": "https://github.com/HadasaWiner/my-llm-agent/releases/download/v1.0.0/agent.exe",
+  "target_audience": "Private investors",
+  "professional_fields": [
+    "Finance",
+    "News Monitoring"
+  ],
+  "tasks_capable_of_performing": [
+    "Stock news search",
+    "Relevance filtering",
+    "Materiality ranking",
+    "Sourced report writing"
+  ],
+  "examples_of_suitable_questions": [
+    "What is new with NVDA?",
+    "Summarize important news for the tickers in watchlist.txt"
+  ],
+  "technical_specifications": {
+    "framework": "LangGraph",
+    "llm_provider": "OpenRouter",
+    "supported_models": [
+      "openrouter/free",
+      "nvidia/nemotron-3.5-super-vl:free",
+      "deepseek/deepseek-v4.1-flash-1214",
+      "z-ai/glm-5.3"
+    ],
+    "features_enabled": {
+      "rag": false,
+      "web_search": true,
+      "code_execution": false,
+      "mcp_support": false
+    },
+    "required_permissions": [
+      "network_access",
+      "local_file_read",
+      "local_file_write"
+    ]
+  }
+}

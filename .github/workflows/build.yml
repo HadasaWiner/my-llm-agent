@@ -1,0 +1,42 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - name: Build agent.exe
+        run: pyinstaller --onefile --console --name agent run_agent.py
+      - name: Smoke test the exe against a local fake API
+        run: python tests/smoke_exe.py dist/agent.exe
+      - uses: actions/upload-artifact@v7
+        with:
+          name: agent-exe
+          path: dist/agent.exe
+      - name: Refuse to release with unfilled details
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: bash
+        run: |
+          if grep -n "TO_FILL" manifest.json; then echo "Fill in manifest.json first"; exit 1; fi
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/agent.exe .env.example --title "$GITHUB_REF_NAME" --notes "Put .env beside agent.exe (see README)."
